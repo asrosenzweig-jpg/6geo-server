@@ -1,0 +1,14 @@
+{
+  "name": "6geo-server",
+  "version": "1.0.0",
+  "description": "6GEO backend — runs on Mac Mini, proxies Haiku hub-matching calls",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5"
+  }
+}
